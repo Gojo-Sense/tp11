@@ -1,6 +1,6 @@
-package ma.rest.spring.repositories;
+package com.bankapp.management.repository;
 
-import ma.rest.spring.entities.Account;
+import com.bankapp.management.model.Account;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.rest.core.annotation.RepositoryRestResource;
 import org.springframework.stereotype.Repository;

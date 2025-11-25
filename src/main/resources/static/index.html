@@ -29,8 +29,8 @@
             <div class="card-body">
                 <form id="accountForm">
                     <div class="mb-3">
-                        <label for="solde" class="form-label">Balance:</label>
-                        <input type="number" class="form-control" id="solde" step="0.01" required>
+                        <label for="balance" class="form-label">Balance:</label>
+                        <input type="number" class="form-control" id="balance" step="0.01" required>
                     </div>
                     <div class="mb-3">
                         <label for="type" class="form-label">Account Type:</label>
@@ -95,11 +95,11 @@
         async function addAccount(event) {
             event.preventDefault();
             
-            const solde = document.getElementById('solde').value;
+            const balance = document.getElementById('balance').value;
             const type = document.getElementById('type').value;
             
             const accountData = {
-                balance: parseFloat(solde),
+                balance: parseFloat(balance),
                 type: type,
                 creationDate: new Date().toISOString().split('T')[0]
             };

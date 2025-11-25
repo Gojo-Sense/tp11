@@ -1,4 +1,4 @@
-package ma.rest.spring;
+package com.bankapp.management;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

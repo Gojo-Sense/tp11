@@ -1,4 +1,4 @@
-package ma.rest.spring.entities;
+package com.bankapp.management.model;
 
 public enum AccountType {
     CHECKING, SAVINGS

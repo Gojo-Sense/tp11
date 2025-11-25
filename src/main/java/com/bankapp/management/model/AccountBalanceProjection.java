@@ -1,4 +1,4 @@
-package ma.rest.spring.entities;
+package com.bankapp.management.model;
 
 import org.springframework.data.rest.core.config.Projection;
 
